@@ -42,7 +42,7 @@ cmake --build build --config Debug
 .\build\Debug\BurmaldaCasino.exe
 ```
 
-##Роли
+## Роли
 
 - **Мельников Николай** - ответственный за механику миниигр. Ветка - **feature/minigames**
 
